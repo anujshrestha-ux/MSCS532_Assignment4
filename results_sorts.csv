@@ -1,0 +1,61 @@
+dataset,n,algorithm,time_ms,comparisons
+random,1000,heapsort,1.09,16860
+random,1000,merge sort,0.96,8704
+random,1000,quicksort,1.03,14901
+random,2000,heapsort,2.41,37746
+random,2000,merge sort,2.12,19428
+random,2000,quicksort,2.22,33567
+random,4000,heapsort,5.39,83484
+random,4000,merge sort,4.51,42831
+random,4000,quicksort,4.98,68841
+random,8000,heapsort,12.39,182860
+random,8000,merge sort,10.05,93640
+random,8000,quicksort,10.19,158252
+random,16000,heapsort,26.19,397754
+random,16000,merge sort,21.2,203311
+random,16000,quicksort,21.42,343831
+sorted,1000,heapsort,1.09,17626
+sorted,1000,merge sort,0.64,4932
+sorted,1000,quicksort,0.93,14594
+sorted,2000,heapsort,2.43,39190
+sorted,2000,merge sort,1.37,10864
+sorted,2000,quicksort,1.99,33949
+sorted,4000,heapsort,5.41,86616
+sorted,4000,merge sort,2.95,23728
+sorted,4000,quicksort,4.01,69376
+sorted,8000,heapsort,11.88,189510
+sorted,8000,merge sort,6.27,51456
+sorted,8000,quicksort,8.79,157563
+sorted,16000,heapsort,25.85,410958
+sorted,16000,merge sort,13.36,110912
+sorted,16000,quicksort,17.64,324427
+reverse,1000,heapsort,0.97,15982
+reverse,1000,merge sort,0.66,5044
+reverse,1000,quicksort,0.95,14955
+reverse,2000,heapsort,2.2,35986
+reverse,2000,merge sort,1.39,11088
+reverse,2000,quicksort,1.99,31756
+reverse,4000,heapsort,4.98,80176
+reverse,4000,merge sort,2.99,24176
+reverse,4000,quicksort,4.31,74708
+reverse,8000,heapsort,10.83,176098
+reverse,8000,merge sort,6.37,52352
+reverse,8000,quicksort,8.71,150987
+reverse,16000,heapsort,23.92,384452
+reverse,16000,merge sort,13.42,112704
+reverse,16000,quicksort,18.23,328504
+repeated,1000,heapsort,0.94,15900
+repeated,1000,merge sort,0.9,8481
+repeated,1000,quicksort,0.93,12530
+repeated,2000,heapsort,2.09,35224
+repeated,2000,merge sort,1.97,18856
+repeated,2000,quicksort,2.03,28068
+repeated,4000,heapsort,4.68,77688
+repeated,4000,merge sort,4.25,41488
+repeated,4000,quicksort,4.13,57540
+repeated,8000,heapsort,10.11,169376
+repeated,8000,merge sort,9.13,90527
+repeated,8000,quicksort,8.67,122742
+repeated,16000,heapsort,21.98,367286
+repeated,16000,merge sort,19.51,196529
+repeated,16000,quicksort,18.39,258778

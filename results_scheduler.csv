@@ -1,0 +1,4 @@
+policy,avg_wait,max_wait,avg_wait_high,avg_wait_low,max_wait_low,deadline_misses,switches,makespan
+fifo,38.32,134,38.74,36.08,123,787,2000,9486
+priority,38.84,1038,1.29,115.76,1038,367,2691,9486
+priority+aging,38.88,191,8.66,74.74,191,727,2532,9486
